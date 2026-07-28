@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NoteNest - Notes Application</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-book-open"></i>
+            <h2>NoteNest</h2>
+        </div>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search notes..."
+            >
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+    </header>
+
+    <!-- Dashboard -->
+    <section class="dashboard">
+
+        <div class="card">
+            <i class="fa-solid fa-note-sticky"></i>
+            <h3>Total Notes</h3>
+            <p id="totalNotes">0</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-thumbtack"></i>
+            <h3>Pinned</h3>
+            <p id="pinnedNotes">0</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-layer-group"></i>
+            <h3>Categories</h3>
+            <p id="totalCategories">0</p>
+        </div>
+
+    </section>
+
+    <!-- Add Note -->
+
+    <section class="note-form">
+
+        <h2>Create New Note</h2>
+
+        <input
+            type="text"
+            id="title"
+            placeholder="Enter title"
+        >
+
+        <textarea
+            id="content"
+            rows="6"
+            placeholder="Write your note here..."
+        ></textarea>
+
+        <div class="bottom-row">
+
+            <select id="category">
+
+                <option value="Personal">Personal</option>
+                <option value="Study">Study</option>
+                <option value="Work">Work</option>
+                <option value="Ideas">Ideas</option>
+
+            </select>
+
+            <span id="charCount">
+                0 Characters
+            </span>
+
+        </div>
+
+        <button id="saveBtn">
+            <i class="fa-solid fa-plus"></i>
+            Add Note
+        </button>
+
+    </section>
+
+    <!-- Notes -->
+
+    <section class="notes-section">
+
+        <div class="section-title">
+            <h2>My Notes</h2>
+        </div>
+
+        <div id="notesContainer">
+
+            <!-- JavaScript will create notes here -->
+
+        </div>
+
+    </section>
+
+    <!-- Empty State -->
+
+    <div id="emptyState">
+
+        <i class="fa-regular fa-face-smile"></i>
+
+        <h2>No Notes Yet</h2>
+
+        <p>Create your first note to get started.</p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
